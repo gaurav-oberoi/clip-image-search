@@ -1,0 +1,27 @@
+{
+  "name": "clip-image-search",
+  "version": "1.0.0",
+  "description": "Search your local images by text using CLIP embeddings — no API, no cloud.",
+  "type": "module",
+  "bin": {
+    "clip-search": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "sample-images": "tsx src/make-samples.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "sharp": "^0.33.5"
+  },
+  "license": "MIT"
+}
